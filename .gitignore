@@ -1,0 +1,10 @@
+backups/
+restore/
+logs/
+data/
+.env
+.env.*
+.aws/
+*.pem
+*.key
+*.tar.gz
